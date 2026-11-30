@@ -60,8 +60,9 @@ export default function Navbar() {
         style={{
           position: "fixed",
           top: "20px",
-          left: "50%",
-          transform: "translateX(-50%)",
+          left: 0,
+          right: 0,
+          marginInline: "auto",
           zIndex: 1000,
           width: "calc(100% - 48px)",
           maxWidth: "1000px",
@@ -81,23 +82,6 @@ export default function Navbar() {
             boxShadow: scrolled ? "0 8px 48px rgba(0,0,0,0.4)" : "none",
           }}
         >
-          {/* Logo */}
-          <a
-            href="#home"
-            onClick={(e: React.MouseEvent) => {
-              e.preventDefault();
-              handleNavClick("#home");
-            }}
-            style={{
-              display: "flex",
-              alignItems: "center",
-              gap: tokens.spacing.sm,
-              textDecoration: "none",
-              padding: `${tokens.spacing.sm} ${tokens.spacing.md}`,
-            }}
-          >
-          </a>
-
           {/* Desktop Nav */}
           <nav aria-label="Main navigation" className="desktop-nav">
             <ul
@@ -135,7 +119,7 @@ export default function Navbar() {
                         fontWeight: 600,
                         letterSpacing: "0.02em",
                         textDecoration: "none",
-                        color: isActive ? activeColor : tokens.colors.textMuted,
+                        color: isActive ? activeColor : tokens.colors.textSecondary,
                         background: "transparent",
                         transition: `color ${tokens.transition.base}`,
                         whiteSpace: "nowrap",
