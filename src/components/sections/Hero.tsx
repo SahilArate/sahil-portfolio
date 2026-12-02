@@ -281,8 +281,8 @@ export default function Hero() {
               View Projects
             </Button>
             <Button
-              href="/Sahil-.pdf"
-              download="Sahil-.pdf"
+              href="/Sahil_Arate.pdf"
+              download="Sahil_Arate.pdf"
               variant="secondary"
               size="lg"
               icon={<span>↓</span>}
