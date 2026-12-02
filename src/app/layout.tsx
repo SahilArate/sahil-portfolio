@@ -43,8 +43,7 @@ const themeScript = `
   (function() {
     try {
       var saved = localStorage.getItem('sahil-theme');
-      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      var theme = saved || (prefersDark ? 'dark' : 'light');
+      var theme = saved || 'light';
       document.documentElement.setAttribute('data-theme', theme);
     } catch(e) {}
   })();
@@ -58,7 +57,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      data-theme="dark"
+      data-theme="light"
       suppressHydrationWarning
       className={`${syne.variable} ${dmSans.variable}`}
     >

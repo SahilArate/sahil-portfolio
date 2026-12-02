@@ -6,11 +6,11 @@ import { tokens } from "@/tokens";
 import type { Theme } from "@/types";
 
 function getSnapshot(): Theme {
-  return (document.documentElement.getAttribute("data-theme") as Theme) ?? "dark";
+  return (document.documentElement.getAttribute("data-theme") as Theme) ?? "light";
 }
 
 function getServerSnapshot(): Theme {
-  return "dark";
+  return "light";
 }
 
 function subscribe(onChange: () => void): () => void {

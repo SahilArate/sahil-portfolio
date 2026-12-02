@@ -4,11 +4,11 @@ import { useCallback, useSyncExternalStore } from "react";
 import type { Theme } from "@/types";
 
 function getThemeSnapshot(): Theme {
-  return (document.documentElement.getAttribute("data-theme") as Theme) ?? "dark";
+  return (document.documentElement.getAttribute("data-theme") as Theme) ?? "light";
 }
 
 function getServerSnapshot(): Theme {
-  return "dark";
+  return "light";
 }
 
 function subscribeToTheme(onStoreChange: () => void): () => void {
