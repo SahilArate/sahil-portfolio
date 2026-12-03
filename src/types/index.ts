@@ -7,7 +7,7 @@ export type NavItem = {
 
 export type SkillLevel = "Expert" | "Advanced" | "Proficient";
 
-export type SkillCategory = "Frontend" | "Backend" | "Cloud" | "Mobile";
+export type SkillCategory = "Frontend" | "Backend" | "Cloud" | "Mobile" | "AI";
 
 export interface Skill {
   name: string;
