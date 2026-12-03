@@ -2,6 +2,39 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    id: "agent-model-router",
+    title: "Agent Model Router — Risk-Aware LLM Routing",
+    description:
+      "Routes each agent call to the lowest-cost model backed by task-specific evidence—then verifies outputs, escalates failures, or safely abstains within strict workflow budgets.",
+    longDescription:
+      "Agent Model Router is a full-stack routing and execution layer for multi-agent LLM workflows. Its capability registry tracks success by model, agent role, and task category, using conservative Bayesian lower bounds so a model must earn trust with evidence. For every call, the router enforces hard constraints—including risk-specific quality floors, provider allow-lists, sensitive-data approval, context and tool requirements, and worst-case cost—then selects the cheapest eligible model. A bounded planner → worker → synthesizer workflow sends outputs through deterministic schema and rule checks before an optional independent LLM judge; failed answers escalate with verification evidence, while unverified results or exhausted budgets lead to a safe abstention. The FastAPI backend exposes health, model catalog, workflow, and benchmark endpoints with detailed per-call routing and cost traces, while a React + TypeScript dashboard visualizes runs and benchmark results. A reproducible benchmark compares five routing strategies on generated tasks, and guarded profiling tools can measure real providers, build capability profiles, trace routing decisions, and compare judges. Benchmark figures are explicitly simulated—not a claim of production performance—and the hosted demo runs in simulation mode without provider API keys.",
+    tags: [
+      "Python 3.11",
+      "FastAPI",
+      "Pydantic v2",
+      "React",
+      "TypeScript",
+      "Vite",
+      "LiteLLM",
+      "Bayesian Capability Estimation",
+      "LLM Routing",
+      "Multi-Agent Systems",
+      "LLM-as-Judge",
+      "pytest",
+    ],
+    liveUrl: "https://agent-model-router.vercel.app",
+    githubUrl: "https://github.com/SahilArate/agent-model-router",
+    featured: true,
+    icon: "🎛️",
+    accentColor: "#8b5cf6",
+    metrics: [
+      { label: "Simulated Success", value: "97.1%" },
+      { label: "Simulated Cost Saving", value: "~8%" },
+      { label: "Automated Tests", value: "160+" },
+      { label: "Task Categories", value: "5" },
+    ],
+  },
+  {
     id: "weeklyai",
     title: "WeeklyAI — Multi-Agent AI Weekly Planner",
     description:
