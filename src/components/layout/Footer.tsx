@@ -260,7 +260,7 @@ export default function Footer() {
               margin: 0,
             }}
           >
-            © {new Date().getFullYear()} Sahil Arate. Built with Next.js & Framer Motion.
+            © {new Date().getFullYear()} Sahil Arate.
           </p>
 
           <button
