@@ -295,7 +295,7 @@ export default function Experience() {
               {
                 degree: "BE — Computer Science & Engineering",
                 school: "KLS Gogte Institute of Technology, Belagavi",
-                period: "2020 – 2026",
+                period: "2022 – 2026",
                 color: tokens.colors.accentGreen,
               },
               {
