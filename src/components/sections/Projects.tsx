@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { tokens } from "@/tokens";
 import SectionHeader from "@/components/ui/SectionHeader";
@@ -108,7 +107,97 @@ function QueryGraphVisual() {
   );
 }
 
-// ── Generic topology visual for non-QueryGraph featured projects ──────────────
+// ── Cloud AI Discovery visual ─────────────────────────────────────────────────
+function CloudDiscoveryVisual() {
+  const clouds = [
+    { label: "AWS", top: "14px", left: "12px", color: "#f59e0b" },
+    { label: "GCP", top: "14px", right: "12px", color: "#38bdf8" },
+    { label: "AZ", bottom: "14px", left: "50%", color: "#60a5fa" },
+  ];
+
+  return (
+    <div
+      style={{ position: "relative", width: "160px", height: "160px", flexShrink: 0 }}
+      aria-hidden="true"
+    >
+      {[0, 0.9].map((delay, i) => (
+        <div
+          key={i}
+          style={{
+            position: "absolute",
+            top: "50%",
+            left: "50%",
+            width: "82px",
+            height: "82px",
+            borderRadius: "50%",
+            border: "1px solid rgba(56,189,248,0.22)",
+            animation: "cloudDiscoveryPulse 2.8s ease-out infinite",
+            animationDelay: `${delay}s`,
+          }}
+        />
+      ))}
+
+      {clouds.map((cloud) => (
+        <div
+          key={cloud.label}
+          style={{
+            position: "absolute",
+            top: cloud.top,
+            bottom: cloud.bottom,
+            left: cloud.left,
+            right: cloud.right,
+            transform: cloud.left === "50%" ? "translateX(-50%)" : undefined,
+            width: "38px",
+            height: "38px",
+            borderRadius: "10px",
+            background: "rgba(14,14,22,0.92)",
+            border: `1px solid ${cloud.color}55`,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            fontSize: "9px",
+            fontWeight: 800,
+            color: cloud.color,
+            boxShadow: `0 0 18px ${cloud.color}16`,
+          }}
+        >
+          {cloud.label}
+        </div>
+      ))}
+
+      <div
+        style={{
+          position: "absolute",
+          top: "50%",
+          left: "50%",
+          transform: "translate(-50%,-50%)",
+          width: "56px",
+          height: "56px",
+          borderRadius: "16px",
+          background: "rgba(56,189,248,0.10)",
+          border: "1px solid rgba(56,189,248,0.38)",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          fontSize: "1.45rem",
+          boxShadow: "0 0 30px rgba(56,189,248,0.24)",
+          zIndex: 2,
+        }}
+      >
+        🛡️
+      </div>
+
+      <style>{`
+        @keyframes cloudDiscoveryPulse {
+          0%   { transform: translate(-50%,-50%) scale(0.75); opacity: 0.9; }
+          100% { transform: translate(-50%,-50%) scale(1.9);  opacity: 0; }
+        }
+      `}</style>
+    </div>
+  );
+}
+
+// ── Generic topology visual for other featured projects ───────────────────────
 function TopologyMini() {
   return (
     <div
@@ -197,7 +286,12 @@ function FeaturedProject({ project }: { project: Project }) {
   const shouldReduceMotion = useReducedMotion();
 
   // Pick the right visual based on project id
-  const Visual = project.id === "querygraph" ? QueryGraphVisual : TopologyMini;
+  const Visual =
+    project.id === "cloud-ai-discovery-agent"
+      ? CloudDiscoveryVisual
+      : project.id === "querygraph"
+        ? QueryGraphVisual
+        : TopologyMini;
 
   return (
     <motion.div
@@ -352,7 +446,7 @@ function FeaturedProject({ project }: { project: Project }) {
           <div style={{ display: "flex", gap: tokens.spacing.md, flexWrap: "wrap" }}>
             {project.liveUrl && (
               <Button href={project.liveUrl} target="_blank" variant="primary" size="sm">
-                ↗ Live Demo
+                {project.id === "cloud-ai-discovery-agent" ? "↗ API Docs" : "↗ Live Demo"}
               </Button>
             )}
             {project.githubUrl && (

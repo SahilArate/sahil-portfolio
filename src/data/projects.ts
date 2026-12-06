@@ -2,6 +2,41 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    id: "cloud-ai-discovery-agent",
+    title: "Cloud AI Discovery Agent",
+    description:
+      "Discovers and governs AI usage across AWS, GCP, and Azure, separating AI evidence, live activity, and approval status before routing ambiguous cases to cost-aware LLM analysis.",
+    longDescription:
+      "Cloud AI Discovery Agent is a multi-cloud governance platform that inventories AI usage and shadow AI across AWS, GCP, and Azure. Its deterministic detection pipeline separates four distinct questions: whether a resource is AI, whether it is active, whether it is approved, and how it is governed. Read-only cloud collectors gather evidence, correlate AI-named secrets with workloads, resolve ownership and usage signals, match assets against an approved register, and assign risk and review status. Ambiguous findings can be inspected by an optional Groq-backed LLM, but rules remain authoritative and the system can never promote an asset to AI-confirmed from model output alone. An LLM router starts on the smallest eligible model, escalates only unusable results, and enforces per-scan budgets with complete cost and outcome logging. FastAPI exposes the inventory, coverage, review queue, change history, health, and LLM cost endpoints, while a Next.js dashboard provides an inventory and governance workflow over PostgreSQL. The hosted demo uses Neon, Render, and Vercel with invented read-only data; live AWS coverage was attempted but restricted by account-level controls, and GCP/Azure collectors currently run from fixtures.",
+    tags: [
+      "Python 3.11",
+      "FastAPI",
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Groq",
+      "ISO/IEC 42001",
+      "Docker",
+      "pytest",
+      "Alembic",
+    ],
+    liveUrl: "https://cloud-ai-discovery-agent.onrender.com/docs",
+    githubUrl: "https://github.com/SahilArate/cloud-AI-discovery-agent",
+    featured: true,
+    icon: "☁️",
+    accentColor: "#38bdf8",
+    metrics: [
+      { label: "Cloud Platforms", value: "3" },
+      { label: "AI Verdicts", value: "4" },
+      { label: "Model Routing", value: "Cost-aware" },
+      { label: "Demo Data", value: "Simulated" },
+    ],
+  },
+  {
     id: "agent-model-router",
     title: "Agent Model Router — Risk-Aware LLM Routing",
     description:
