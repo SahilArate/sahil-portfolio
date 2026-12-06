@@ -7,6 +7,7 @@ import Button from "@/components/ui/Button";
 
 const ROLES = [
   "Full Stack Developer",
+  "Open Source Contributor on GitHub",
   "Cloud Enthusiast",
   "React Specialist",
   "TypeScript Advocate",
@@ -264,7 +265,20 @@ export default function Hero() {
           >
             Computer Science engineer from Belgaum, Karnataka, and Software Engineer Intern at Seratek System Pvt Ltd.
             I build fast, accessible, and beautifully designed web applications, turning complex problems into clean,
-            scalable products using modern technologies and cloud computing.
+            scalable products using modern technologies and cloud computing. I actively contribute to open source;
+            you can find my merged pull requests on{" "}
+            <a
+              href="https://github.com/SahilArate"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                color: tokens.colors.accentGreen,
+                fontWeight: 600,
+                textDecoration: "none",
+              }}
+            >
+              GitHub
+            </a>.
           </motion.p>
 
           {/* CTA Buttons */}
