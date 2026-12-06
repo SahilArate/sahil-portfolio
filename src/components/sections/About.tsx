@@ -275,7 +275,7 @@ export default function About() {
           {/* Social links */}
           <div style={{ display: "flex", gap: tokens.spacing.md }}>
             {[
-              { label: "GitHub",   href: "https://github.com/SahilArate",                          icon: "⌥" },
+              { label: "GitHub",   href: "https://github.com/SahilArate",                          icon: "/github-logo.png", isImage: true },
               { label: "LinkedIn", href: "https://www.linkedin.com/in/sahil-arate-ba9a14254/",     icon: "in" },
               { label: "Email",    href: "mailto:sahilarate5@gmail.com",                            icon: "✉" },
             ].map((link) => (
@@ -303,7 +303,19 @@ export default function About() {
                   justifyContent: "center",
                 }}
               >
-                <span aria-hidden="true">{link.icon}</span>
+                <span aria-hidden="true" style={{ display: "inline-flex", alignItems: "center" }}>
+                  {link.isImage ? (
+                    <Image
+                      src={link.icon}
+                      alt=""
+                      width={18}
+                      height={18}
+                      style={{ objectFit: "contain" }}
+                    />
+                  ) : (
+                    link.icon
+                  )}
+                </span>
                 <span>{link.label}</span>
               </motion.a>
             ))}

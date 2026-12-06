@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
+import Image from "next/image";
 import { tokens } from "@/tokens";
 import Button from "@/components/ui/Button";
 
@@ -277,6 +278,13 @@ export default function Hero() {
                 textDecoration: "none",
               }}
             >
+              <Image
+                src="/github-logo.png"
+                alt=""
+                width={18}
+                height={18}
+                style={{ marginRight: "6px", verticalAlign: "middle" }}
+              />
               GitHub
             </a>.
           </motion.p>

@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
+import Image from "next/image";
 import { tokens } from "@/tokens";
 import SectionHeader from "@/components/ui/SectionHeader";
 import Card from "@/components/ui/Card";
@@ -451,7 +452,8 @@ function FeaturedProject({ project }: { project: Project }) {
             )}
             {project.githubUrl && (
               <Button href={project.githubUrl} target="_blank" variant="secondary" size="sm">
-                ⌥ GitHub
+                <Image src="/github-logo.png" alt="" width={16} height={16} style={{ marginRight: "6px", verticalAlign: "middle" }} />
+                GitHub
               </Button>
             )}
           </div>
@@ -557,7 +559,8 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             )}
             {project.githubUrl && (
               <Button href={project.githubUrl} target="_blank" variant="secondary" size="sm">
-                ⌥ Code
+                <Image src="/github-logo.png" alt="" width={16} height={16} style={{ marginRight: "6px", verticalAlign: "middle" }} />
+                Code
               </Button>
             )}
           </div>

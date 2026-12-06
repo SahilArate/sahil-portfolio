@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
+import Image from "next/image";
 import { tokens } from "@/tokens";
 
 const LINKS = [
@@ -14,7 +15,7 @@ const LINKS = [
 ];
 
 const SOCIALS = [
-  { label: "GitHub",   href: "https://github.com/SahilArate",                       icon: "⌥" },
+  { label: "GitHub",   href: "https://github.com/SahilArate",                       icon: "/github-logo.png", isImage: true },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/sahil-arate-ba9a14254/",  icon: "in" },
   { label: "Email",    href: "mailto:sahilarate5@gmail.com",                         icon: "✉" },
 ];
@@ -225,7 +226,17 @@ export default function Footer() {
                     }}
                     aria-hidden="true"
                   >
-                    {social.icon}
+                    {social.isImage ? (
+                      <Image
+                        src={social.icon}
+                        alt=""
+                        width={16}
+                        height={16}
+                        style={{ objectFit: "contain" }}
+                      />
+                    ) : (
+                      social.icon
+                    )}
                   </span>
                   {social.label}
                 </motion.a>

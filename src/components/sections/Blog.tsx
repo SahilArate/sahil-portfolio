@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
+import Image from "next/image";
 import { tokens } from "@/tokens";
 import SectionHeader from "@/components/ui/SectionHeader";
 import Card from "@/components/ui/Card";
@@ -260,7 +261,8 @@ export default function Blog() {
             variant="primary"
             size="md"
           >
-            Follow on GitHub →
+            <Image src="/github-logo.png" alt="" width={18} height={18} style={{ marginRight: "8px", verticalAlign: "middle" }} />
+            Follow on GitHub
           </Button>
         </div>
       </motion.div>
