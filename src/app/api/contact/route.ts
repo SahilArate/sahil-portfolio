@@ -7,9 +7,9 @@ export async function POST(req: NextRequest): Promise<NextResponse<ApiResponse>>
     const body: ContactFormData = await req.json();
 
     // Validate all required fields
-    const { name, email, projectType, message } = body;
+    const { name, email, message } = body;
 
-    if (!name || !email || !projectType || !message) {
+    if (!name || !email || !message) {
       return NextResponse.json(
         { success: false, message: "All fields are required." },
         { status: 400 }
@@ -41,7 +41,7 @@ export async function POST(req: NextRequest): Promise<NextResponse<ApiResponse>>
     }
 
     // Send the email
-    await sendContactEmail({ name, email, projectType, message });
+    await sendContactEmail({ name, email, message });
 
     return NextResponse.json(
       { success: true, message: "Message sent successfully! I will get back to you within 24 hours." },

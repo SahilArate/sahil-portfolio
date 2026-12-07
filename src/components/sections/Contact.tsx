@@ -9,16 +9,6 @@ import type { ContactFormData, ApiResponse } from "@/types";
 
 type FormStatus = "idle" | "loading" | "success" | "error";
 
-const PROJECT_TYPES = [
-  "Web Application",
-  "Mobile App",
-  "E-commerce",
-  "AI/ML Integration",
-  "Cloud Solutions",
-  "Consultation",
-  "Other",
-];
-
 const CONTACT_INFO = [
   {
     icon: "✉",
@@ -80,7 +70,6 @@ export default function Contact() {
   const [form, setForm] = useState<ContactFormData>({
     name: "",
     email: "",
-    projectType: PROJECT_TYPES[0],
     message: "",
   });
 
@@ -106,7 +95,7 @@ export default function Contact() {
 
       if (data.success) {
         setStatus("success");
-        setForm({ name: "", email: "", projectType: PROJECT_TYPES[0], message: "" });
+        setForm({ name: "", email: "", message: "" });
       } else {
         setStatus("error");
         setErrorMsg(data.message);
@@ -406,25 +395,6 @@ export default function Contact() {
                       disabled={status === "loading"}
                     />
                   </div>
-                </div>
-
-                {/* Project type */}
-                <div>
-                  <label htmlFor="projectType" style={labelStyle}>Project Type</label>
-                  <select
-                    id="projectType"
-                    name="projectType"
-                    value={form.projectType}
-                    onChange={handleChange}
-                    style={{ ...inputStyle, color: tokens.colors.textPrimary }}
-                    disabled={status === "loading"}
-                  >
-                    {PROJECT_TYPES.map((type) => (
-                      <option key={type} value={type} style={{ background: "#101018" }}>
-                        {type}
-                      </option>
-                    ))}
-                  </select>
                 </div>
 
                 {/* Message */}
