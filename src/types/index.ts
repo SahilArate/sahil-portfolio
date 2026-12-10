@@ -40,7 +40,7 @@ export interface Experience {
   role: string;
   company: string;
   period: string;
-  description: string;
+  description: string | string[];
   type: "internship" | "job" | "freelance";
 }
 

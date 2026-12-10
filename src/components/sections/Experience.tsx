@@ -133,17 +133,56 @@ export default function Experience() {
                 </p>
 
                 {/* Description */}
-                <p
-                  style={{
-                    fontSize: tokens.font.sm,
-                    color: tokens.colors.textMuted,
-                    lineHeight: 1.75,
-                  }}
-                >
-                  {exp.description}
-                </p>
+                {Array.isArray(exp.description) ? (
+                  <ul
+                    style={{
+                      margin: 0,
+                      paddingLeft: "18px",
+                      display: "flex",
+                      flexDirection: "column",
+                      gap: "8px",
+                      fontSize: tokens.font.sm,
+                      color: tokens.colors.textMuted,
+                      lineHeight: 1.75,
+                    }}
+                  >
+                    {exp.description.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p
+                    style={{
+                      fontSize: tokens.font.sm,
+                      color: tokens.colors.textMuted,
+                      lineHeight: 1.75,
+                    }}
+                  >
+                    {exp.description}
+                  </p>
+                )}
 
                 {/* Type badge */}
+                {exp.id === "seratek" && (
+                  <div style={{ display: "flex", flexWrap: "wrap", gap: tokens.spacing.sm, marginTop: tokens.spacing.md }}>
+                    {["NestJS", "Next.js", "FastAPI", "React", "TypeScript", "RAG"].map((tag) => (
+                      <span
+                        key={tag}
+                        style={{
+                          padding: "3px 10px",
+                          background: `color-mix(in srgb, ${tokens.colors.accentGreen} 8%, transparent)`,
+                          border: `1px solid color-mix(in srgb, ${tokens.colors.accentGreen} 20%, transparent)`,
+                          borderRadius: tokens.radius.full,
+                          fontSize: "10px",
+                          fontWeight: 600,
+                          color: tokens.colors.accentGreen,
+                        }}
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                )}
                 {exp.id === "suprmentr" && (
                   <div style={{ display: "flex", flexWrap: "wrap", gap: tokens.spacing.sm, marginTop: tokens.spacing.md }}>
                     {["React", "Next.js", "TypeScript", "Node.js", "MongoDB", "Tailwind CSS"].map((tag) => (

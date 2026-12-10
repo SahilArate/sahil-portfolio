@@ -5,9 +5,13 @@ export const experiences: Experience[] = [
     id: "seratek",
     role: "Software Engineer Intern",
     company: "Seratek System Pvt Ltd",
-    period: "Oct 2026 – Present",
-    description:
-      "Working as a Software Engineer Intern, contributing to the development and maintenance of production software. Collaborating with the engineering team on feature development, code reviews, and delivering reliable, well-tested solutions.",
+    period: "Sept 2026 – Present",
+    description: [
+      "Built the backend of an ERP platform with NestJS and Next.js APIs, owning the data layer end to end through database schema design, REST APIs and query optimization behind the core modules.",
+      "Engineered the backend for LLM-driven AI agents that help users work on and complete their tasks, using FastAPI and NestJS services with RAG pipelines that ground every response in live application data instead of model memory.",
+      "Designed and managed the databases and APIs shared by the agents and ERP screens, keeping both connected to the same consistent, production data.",
+      "Worked across the stack in React, TypeScript and Next.js, tracing bugs from the UI through the API and database to keep frontend and backend behavior consistent.",
+    ],
     type: "internship",
   },
   {
