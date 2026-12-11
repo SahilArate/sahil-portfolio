@@ -241,9 +241,9 @@ export default function Experience() {
           >
             {[
               { num: "4",    label: "Internships",    color: tokens.colors.accentGreen },
-              { num: "2+",   label: "Years Learning", color: tokens.colors.accentPurple },
-              { num: "5+",   label: "Projects Built", color: tokens.colors.accentPink },
-              { num: "10+",  label: "Technologies",   color: tokens.colors.accentAmber },
+              { num: "4+",   label: "Years Learning", color: tokens.colors.accentPurple },
+              { num: "20+",   label: "Projects Built", color: tokens.colors.accentPink },
+              { num: "21+",  label: "Technologies",   color: tokens.colors.accentAmber },
             ].map((stat) => (
               <div
                 key={stat.label}
