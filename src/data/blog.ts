@@ -3,36 +3,42 @@ import type { BlogPost } from "@/types";
 export const blogPosts: BlogPost[] = [
   {
     id: "1",
-    title: "Building a Multi-Agent AI Weekly Planner with LangGraph and FastAPI",
+    title: "Building an Agent Model Router for Risk-Aware LLM Workflows",
     excerpt:
-      "How I built WeeklyAI, a deployed multi-agent planner that turns plain-English goals into a conflict-free weekly schedule, covering typed agent state, live WebSocket streaming, and pgvector memory.",
+      "How I built a cost-aware Agent Model Router that selects the cheapest eligible LLM, verifies workflow outputs, escalates failures, and safely abstains when evidence or budgets are insufficient.",
     content: `
-When I decided to build an AI project of my own, I knew immediately that a multi-agent planner was the more interesting problem than a single chatbot.
+As multi-agent systems grow, model selection becomes more than an API configuration choice. Every agent call has a task category, risk level, cost limit, quality requirement, and potentially sensitive data. I built the Agent Model Router to make those decisions explicit and repeatable.
 
 ### The Challenge
 
-The task was to turn a messy goal like “gym three times, finish my report, and keep Sunday free” into a realistic weekly schedule in under 10 seconds. I split the work across five specialised agents: Goal, Calendar, Energy, Balance, and Planner.
+The router needed to choose a model for each step of a planner → worker → synthesizer workflow while enforcing provider restrictions, quality floors, context limits, tool requirements, data-approval rules, and worst-case budgets.
 
-### State Contracts First
+### Evidence-Backed Model Selection
 
-Before writing a single prompt, I defined a typed StateGraph in LangGraph. Every agent is a node that reads and writes shared state, and the agents never call each other directly. This means adding or swapping an agent needs zero changes to the others.
+I maintained a capability registry by model, agent role, and task category. Conservative Bayesian lower bounds prevent an under-tested model from appearing reliable too quickly. A model must earn trust through evidence, while observed performance can be measured and compared.
 
-### Streaming Strategy
+### Routing as a Guarded Decision
 
-My rule: every agent step must be visible. An async FastAPI WebSocket streams each agent’s output live to a Next.js 14 and TypeScript frontend, so users watch the plan take shape instead of waiting on a spinner. The Planner agent then resolves conflicts between the agents’ outputs, and surfaces them rather than hiding them.
+For every call, the router first evaluates hard constraints and removes ineligible models. It then selects the cheapest remaining candidate rather than automatically choosing the strongest or most expensive option.
 
-### Memory With pgvector
+The FastAPI backend exposes health, model catalog, workflow, benchmark, routing, and cost-trace endpoints. A React and TypeScript dashboard makes each routing decision and run visible instead of hiding it behind an opaque API call.
 
-Past plans are stored as embeddings in pgvector on Supabase Postgres. Each agent retrieves the user’s past data before it responds, so later schedules adapt to what actually worked for that user instead of starting from scratch.
+### Verification and Safe Failure
+
+The bounded workflow sends agent outputs through deterministic schema and rule checks before an optional independent LLM judge. Failed answers are escalated with verification evidence. If outputs remain unverified or the workflow exhausts its budget, the system safely abstains instead of presenting a weak answer as reliable.
+
+### Benchmarking the Strategy
+
+I added a reproducible benchmark comparing five routing strategies on generated tasks. Guarded profiling tools can also measure real providers and build capability profiles, with the hosted demo intentionally running in simulation mode so it works without provider API keys. These benchmark figures are simulated and are not presented as production performance claims.
 
 ### What I Learned
 
-Multi-agent systems break at the hand-offs, not in individual prompts. Typed state contracts, step-by-step streaming for observability, and surfacing conflicts instead of silently resolving them made the whole system debuggable.
+Reliable agent systems need both routing policy and verification policy. Cost optimisation is useful, but it only becomes safe when eligibility constraints, evidence, traceability, escalation, and fallback behaviour are designed together.
     `,
-    date: "2025-03-15",
-    readTime: "5 min read",
-    tags: ["LangGraph", "FastAPI", "AI", "Case Study"],
-    slug: "building-multi-agent-ai-weekly-planner",
+    date: "2026-12-11",
+    readTime: "6 min read",
+    tags: ["LLM Routing", "FastAPI", "AI", "Case Study"],
+    slug: "building-risk-aware-agent-model-router",
   },
   {
     id: "2",
