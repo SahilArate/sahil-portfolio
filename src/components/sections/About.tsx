@@ -16,8 +16,14 @@ const ABOUT_CARDS = [
   {
     icon: "💡",
     title: "Philosophy",
-    body: "Technology is not just about writing code — it's about creating solutions that make life simpler and smarter. My philosophy is to keep learning, keep building, and use my skills to bring meaningful impact through innovation.",
+    body: "I build technology as a tool for clarity and impact—not complexity. My philosophy combines first-principles engineering with responsible AI: understand the real problem, ground solutions in trustworthy data, and create systems people can reliably use.",
     accent: "#a78bfa",
+  },
+  {
+    icon: "🤖",
+    title: "AI Mindset",
+    body: "I build practical AI systems with LLM agents and RAG pipelines, connecting models to live application data rather than relying on model memory. My focus is grounded responses, human oversight, measurable impact, and taking solutions from prototype to production.",
+    accent: "#38bdf8",
   },
   {
     icon: "🎯",
@@ -30,7 +36,7 @@ const ABOUT_CARDS = [
 const QUICK_FACTS = [
   { label: "Location",   value: "Belgaum, Karnataka, India" },
   { label: "Degree",     value: "BE in Computer Science" },
-  { label: "Focus",      value: "Full Stack + Cloud" },
+  { label: "Focus",      value: "Full Stack + AI" },
   { label: "Status",     value: "Open to opportunities" },
 ];
 
