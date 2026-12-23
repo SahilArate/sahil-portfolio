@@ -163,26 +163,6 @@ export default function Experience() {
                 )}
 
                 {/* Type badge */}
-                {exp.id === "seratek" && (
-                  <div style={{ display: "flex", flexWrap: "wrap", gap: tokens.spacing.sm, marginTop: tokens.spacing.md }}>
-                    {["NestJS", "Next.js", "FastAPI", "React", "TypeScript", "RAG"].map((tag) => (
-                      <span
-                        key={tag}
-                        style={{
-                          padding: "3px 10px",
-                          background: `color-mix(in srgb, ${tokens.colors.accentGreen} 8%, transparent)`,
-                          border: `1px solid color-mix(in srgb, ${tokens.colors.accentGreen} 20%, transparent)`,
-                          borderRadius: tokens.radius.full,
-                          fontSize: "10px",
-                          fontWeight: 600,
-                          color: tokens.colors.accentGreen,
-                        }}
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                )}
                 {exp.id === "suprmentr" && (
                   <div style={{ display: "flex", flexWrap: "wrap", gap: tokens.spacing.sm, marginTop: tokens.spacing.md }}>
                     {["React", "Next.js", "TypeScript", "Node.js", "MongoDB", "Tailwind CSS"].map((tag) => (
@@ -240,7 +220,7 @@ export default function Experience() {
             }}
           >
             {[
-              { num: "4",    label: "Internships",    color: tokens.colors.accentGreen },
+              { num: "3",    label: "Internships",    color: tokens.colors.accentGreen },
               { num: "3+",   label: "Years Learning", color: tokens.colors.accentPurple },
               { num: "20+",   label: "Projects Built", color: tokens.colors.accentPink },
               { num: "21+",  label: "Technologies",   color: tokens.colors.accentAmber },
