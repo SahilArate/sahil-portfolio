@@ -9,7 +9,6 @@ import About from "@/components/sections/About";
 import Skills from "@/components/sections/Skills";
 import Projects from "@/components/sections/Projects";
 import Experience from "@/components/sections/Experience";
-import Blog from "@/components/sections/Blog";
 import Contact from "@/components/sections/Contact";
 
 const queryClient = new QueryClient({
@@ -38,7 +37,6 @@ export default function Home() {
         <Skills />
         <Projects />
         <Experience />
-        <Blog />
         <Contact />
       </main>
 

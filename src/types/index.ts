@@ -44,17 +44,6 @@ export interface Experience {
   type: "internship" | "job" | "freelance";
 }
 
-export interface BlogPost {
-  id: string;
-  title: string;
-  excerpt: string;
-  content: string;
-  date: string;
-  readTime: string;
-  tags: string[];
-  slug: string;
-}
-
 export interface ContactFormData {
   name: string;
   email: string;

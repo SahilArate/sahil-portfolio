@@ -10,7 +10,7 @@ const ABOUT_CARDS = [
   {
     icon: "🚀",
     title: "My Journey",
-    body: "I started with a Diploma in Computer Science and Engineering after 10th, then pursued a B.E. in CSE to strengthen my foundation, and along the way I grew into a full stack developer working with modern web technologies and cloud platforms. Today I’m a Software Engineer Intern at Seratek Systems, where I build scalable backend services and LLM-powered AI agents with RAG pipelines. Earlier, I built an agentic mentor-matching platform at SuperMentr and shipped it on AWS with automated CI/CD. Outside of work, I build projects like WeeklyAI and QueryGraph, and I contribute to open source projects like Cal.com, Supabase and Appwrite.",
+    body: "I started with a Diploma in Computer Science and Engineering after 10th, then pursued a B.E. in CSE to strengthen my foundation, and along the way I grew into a full stack developer working with modern web technologies and cloud platforms. Earlier, I built an agentic mentor-matching platform at SuperMentr and shipped it on AWS with automated CI/CD. Outside of work, I build projects like WeeklyAI and QueryGraph, and I contribute to open source projects like Cal.com, Supabase and Appwrite.",
     accent: "#63ffb4",
   },
   {

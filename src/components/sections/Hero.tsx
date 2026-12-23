@@ -264,7 +264,7 @@ export default function Hero() {
               maxWidth: "560px",
             }}
           >
-            Computer Science engineer from Belgaum, Karnataka, and Software Engineer Intern at Seratek System Pvt Ltd.
+            Computer Science engineer from Belgaum, Karnataka.
             I build fast, accessible, and beautifully designed web applications, turning complex problems into clean,
             scalable products using modern technologies and cloud computing. I actively contribute to open source;
             you can find my merged pull requests on{" "}
