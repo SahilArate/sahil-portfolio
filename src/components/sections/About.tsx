@@ -14,22 +14,10 @@ const ABOUT_CARDS = [
     accent: "#63ffb4",
   },
   {
-    icon: "💡",
-    title: "Philosophy",
-    body: "I build technology as a tool for clarity and impact—not complexity. My philosophy combines first-principles engineering with responsible AI: understand the real problem, ground solutions in trustworthy data, and create systems people can reliably use.",
-    accent: "#a78bfa",
-  },
-  {
     icon: "🤖",
     title: "AI Mindset",
     body: "I build practical AI systems with LLM agents and RAG pipelines, connecting models to live application data rather than relying on model memory. My focus is grounded responses, human oversight, measurable impact, and taking solutions from prototype to production.",
     accent: "#38bdf8",
-  },
-  {
-    icon: "🎯",
-    title: "Goals",
-    body: "I’m a full stack developer building AI-driven projects with LLM agents and RAG, from the backend and data layer to a real-time frontend. My goal is to keep shipping intelligent, production-ready applications on modern cloud platforms while sharpening my problem-solving through Java DSA.",
-    accent: "#f472b6",
   },
 ];
 
