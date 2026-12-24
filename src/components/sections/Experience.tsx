@@ -220,7 +220,7 @@ export default function Experience() {
             }}
           >
             {[
-              { num: "3",    label: "Internships",    color: tokens.colors.accentGreen },
+              { num: "4",    label: "Internships",    color: tokens.colors.accentGreen },
               { num: "3+",   label: "Years Learning", color: tokens.colors.accentPurple },
               { num: "20+",   label: "Projects Built", color: tokens.colors.accentPink },
               { num: "21+",  label: "Technologies",   color: tokens.colors.accentAmber },

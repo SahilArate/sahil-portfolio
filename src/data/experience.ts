@@ -2,6 +2,19 @@ import type { Experience } from "@/types";
 
 export const experiences: Experience[] = [
   {
+    id: "seratek",
+    role: "Software Engineer Intern",
+    company: "Seratek System Private Limited",
+    period: "Present",
+    description: [
+      "Built the backend of an ERP platform with NestJS and Next.js APIs, owning the data layer end to end: database schema design, REST APIs and query optimization behind the core modules.",
+      "Engineered the backend for LLM-driven AI agents that take a task a user adds and help them work on, assist with and complete it, using FastAPI and NestJS services and RAG pipelines that ground every response in live application data instead of model memory.",
+      "Designed and managed the databases and APIs the agents and the ERP screens share, so both read from the same consistent, production data.",
+      "Worked across the stack in React, TypeScript and Next.js, tracing bugs from the UI to the API and database to keep frontend and backend behavior consistent.",
+    ],
+    type: "internship",
+  },
+  {
     id: "suprmentr",
     role: "Full Stack Developer intern",
     company: "Suprmentr",
