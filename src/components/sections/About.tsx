@@ -22,7 +22,7 @@ const ABOUT_CARDS = [
 ];
 
 const QUICK_FACTS = [
-  { label: "Location",   value: "Belgaum, Karnataka, India" },
+  { label: "Location",   value: "Kolphapur, Maharashtra, India" },
   { label: "Degree",     value: "BE in Computer Science" },
   { label: "Focus",      value: "Full Stack + AI" },
   { label: "Status",     value: "Open to opportunities" },
