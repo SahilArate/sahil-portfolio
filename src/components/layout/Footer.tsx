@@ -117,7 +117,7 @@ export default function Footer() {
                 margin: 0,
               }}
             >
-              Full Stack Developer building fast, accessible and beautifully designed web applications.
+              AI Engineer building intelligent AI agents, LLM-powered applications and scalable Generative AI systems.
             </p>
           </div>
 
