@@ -2,6 +2,43 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    id: "weeklyai",
+    title: "WeeklyAI — Multi-Agent AI Weekly Planner",
+    description:
+      "Production-grade multi-agent AI system where 5 specialized LangGraph agents debate, negotiate, and autonomously build your perfect weekly schedule from plain-English goals — streamed live in real time.",
+    longDescription:
+      "WeeklyAI is a full-stack AI SaaS application powered by a 5-agent LangGraph orchestration pipeline. The Goal Agent parses user intent, the Calendar Agent identifies free slots, the Energy Agent maps peak productivity windows, the Balance Agent ensures no day is overloaded, and the Planner Agent resolves all conflicts to produce a final optimized weekly calendar. Every agent message streams live to the frontend via WebSockets, creating a real-time 'agent debate' experience. Built with Next.js 14, FastAPI, LangGraph, Groq LLaMA-3.3 70B, PostgreSQL + pgvector for RAG-based habit memory, Supabase Auth, Redis, and Docker. Features include a weekly calendar UI, task completion tracking with Pomodoro timer, analytics dashboard, AI chat interface, plan templates, and full auth with saved plans.",
+    tags: [
+      "Next.js 14",
+      "TypeScript",
+      "FastAPI",
+      "Python",
+      "LangGraph",
+      "LangChain",
+      "Multi-Agent AI",
+      "Groq LLaMA-3.3 70B",
+      "WebSockets",
+      "RAG",
+      "pgvector",
+      "PostgreSQL",
+      "Supabase",
+      "Redis",
+      "Docker",
+      "Tailwind CSS",
+    ],
+    liveUrl: "https://multi-agent-ai-weekly-planner.vercel.app/",
+    githubUrl: "https://github.com/SahilArate/Multi-agent-AI-weekly-planner",
+    featured: true,
+    icon: "🧠",
+    accentColor: "#3b82f6",
+    metrics: [
+      { label: "AI Agents", value: "5" },
+      { label: "Plan Time", value: "<15s" },
+      { label: "Stack", value: "Full" },
+      { label: "Streaming", value: "Live" },
+    ],
+  },
+  {
     id: "cloud-ai-discovery-agent",
     title: "Cloud AI Discovery Agent",
     description:
@@ -67,43 +104,6 @@ export const projects: Project[] = [
       { label: "Simulated Cost Saving", value: "~8%" },
       { label: "Automated Tests", value: "160+" },
       { label: "Task Categories", value: "5" },
-    ],
-  },
-  {
-    id: "weeklyai",
-    title: "WeeklyAI — Multi-Agent AI Weekly Planner",
-    description:
-      "Production-grade multi-agent AI system where 5 specialized LangGraph agents debate, negotiate, and autonomously build your perfect weekly schedule from plain-English goals — streamed live in real time.",
-    longDescription:
-      "WeeklyAI is a full-stack AI SaaS application powered by a 5-agent LangGraph orchestration pipeline. The Goal Agent parses user intent, the Calendar Agent identifies free slots, the Energy Agent maps peak productivity windows, the Balance Agent ensures no day is overloaded, and the Planner Agent resolves all conflicts to produce a final optimized weekly calendar. Every agent message streams live to the frontend via WebSockets, creating a real-time 'agent debate' experience. Built with Next.js 14, FastAPI, LangGraph, Groq LLaMA-3.3 70B, PostgreSQL + pgvector for RAG-based habit memory, Supabase Auth, Redis, and Docker. Features include a weekly calendar UI, task completion tracking with Pomodoro timer, analytics dashboard, AI chat interface, plan templates, and full auth with saved plans.",
-    tags: [
-      "Next.js 14",
-      "TypeScript",
-      "FastAPI",
-      "Python",
-      "LangGraph",
-      "LangChain",
-      "Multi-Agent AI",
-      "Groq LLaMA-3.3 70B",
-      "WebSockets",
-      "RAG",
-      "pgvector",
-      "PostgreSQL",
-      "Supabase",
-      "Redis",
-      "Docker",
-      "Tailwind CSS",
-    ],
-    liveUrl: "https://multi-agent-ai-weekly-planner.vercel.app/",
-    githubUrl: "https://github.com/SahilArate/Multi-agent-AI-weekly-planner",
-    featured: true,
-    icon: "🧠",
-    accentColor: "#3b82f6",
-    metrics: [
-      { label: "AI Agents", value: "5" },
-      { label: "Plan Time", value: "<15s" },
-      { label: "Stack", value: "Full" },
-      { label: "Streaming", value: "Live" },
     ],
   },
   {
